@@ -1,7 +1,5 @@
 "use client"
 
-import React from 'react';
-
 export const isMobileDevice = () => {
     if (typeof window !== "undefined") {
         const { innerWidth, innerHeight } = window;

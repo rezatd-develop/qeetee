@@ -9,7 +9,7 @@ export default function HomePageCommercialVideo() {
                 <div>
                     <span className='font-size-1500 mb-4'>DISCOVER THE SECRETS OF GOOD SHIRT</span>
                 </div>
-                <img className='rounded' className='w-100 mt-2' src={commercialImg.src} />
+                <img className='rounded w-100 mt-2' src={commercialImg.src} />
             </div>
         </div>
     )
