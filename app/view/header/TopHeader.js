@@ -17,7 +17,7 @@ export default function TopHeader() {
     return (
         <div className='d-flex justify-content-center py-3 align-items-center font-size-750'>
             <div className='d-flex justify-content-between w-75'>
-                <div className='d-flex align-items-center'>
+                <div className='d-none d-lg-flex d-md-flex d-sm-none align-items-center '>
                     <div className='d-flex align-items-center mx-3'>
                         <Image className='mx-2' width={7} src={facebook} />
                         <Image className='mx-2' width={12} src={twitter} />
@@ -31,19 +31,13 @@ export default function TopHeader() {
                     </div>
                 </div>
 
-
                 <div className='d-flex align-items-center '>
                     <div>
-                        {/* <PrimarySelect /> */}
-                        <PrimarySelect />
+                        <PrimarySelect options={['Pounds', 'Dollar']} />
                     </div>
-                    <div> | </div>
+                    <Image className='mx-1' src={divider} />
                     <div>
-                        <select class="form-select" aria-label="Default select example">
-                            <option selected><Image className='mx-2' width={12} src={coins} /> Pound</option>
-                            <option value="1">One</option>
-                            <option value="2">Two</option>
-                        </select>
+                        <PrimarySelect options={['English', 'Persian']} />
                     </div>
                 </div>
             </div>

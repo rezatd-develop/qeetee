@@ -4,8 +4,11 @@ export const metadata = {
 }
 
 export default function RootLayout({ children }) {
- return (
+  return (
     <html lang="en">
+      <head>
+        <script src="https://kit.fontawesome.com/a5e33ce307.js" crossOrigin="anonymous"></script>
+      </head>
       <body>{children}</body>
     </html>
   )

@@ -6,7 +6,7 @@ export default function HeadComponent() {
   return (
     <Head>
       <meta property="og:title" content="My new title" key="title" />
-      <script src="https://kit.fontawesome.com/a5e33ce307.js" crossorigin="anonymous"></script>
+      <script src="https://kit.fontawesome.com/a5e33ce307.js" crossOrigin="anonymous"></script>
     </Head>
   )
 }
