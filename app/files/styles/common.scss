@@ -1,6 +1,8 @@
 //colors
 $dark-gray-color: #303030;
 $text-color: #FAEFF2;
+$white-color: #ffffff;
+$pink-color: #E61F7F;
 
 //font-sizes
 $font-size-750: 0.750rem;
@@ -8,7 +10,13 @@ $font-size-825: 0.875rem;
 $font-size-1000: 1rem;
 $font-size-1125: 1.125rem;
 $font-size-1500: 1.5rem;
-$font-size-1750: 1750rem;
+$font-size-1750: 1.750rem;
+$font-size-2000: 2rem;
+$font-size-3500: 3.8rem;
+
+.white-color {
+    color: $white-color;
+}
 
 .text-color {
     color: $text-color;
@@ -20,6 +28,10 @@ $font-size-1750: 1750rem;
 
 .transparent-background {
     background-color: transparent;
+}
+
+.pink-background {
+    background-color: $pink-color;
 }
 
 .text-color-border {
@@ -52,4 +64,12 @@ $font-size-1750: 1750rem;
 
 .font-size-1750 {
     font-size: $font-size-1750;
+}
+
+.font-size-2000 {
+    font-size: $font-size-2000;
+}
+
+.font-size-3500 {
+    font-size: $font-size-3500;
 }
