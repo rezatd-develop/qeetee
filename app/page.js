@@ -6,6 +6,7 @@ import styles from "./page.module.css";
 import Header from "./view/header/Header";
 import HomePageHeroBanner from "./view/Home/HomePageHeroBanner";
 import HomePageCountDownBanner from "./view/Home/HomePageCountDownBanner";
+import HomePageProducts from "./view/header/HomePageProducts";
 
 export default function Home() {
   return (
@@ -13,6 +14,7 @@ export default function Home() {
       <Header />
       <HomePageHeroBanner />
       <HomePageCountDownBanner />
+      <HomePageProducts />
     </div>
   );
 }

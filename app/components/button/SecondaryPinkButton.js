@@ -1,7 +1,13 @@
+import Image from 'next/image'
 import React from 'react'
 
-export default function SecondaryPinkButton({ text }) {
+export default function SecondaryPinkButton({ icon, iconSize, text }) {
     return (
-        <button className='pink-background transparent-border-color py-2 px-4 white-color rounded font-size-750' type="button">{text}</button>
+        <div className='d-flex'>
+            <button className='d-flex align-items-center pink-background transparent-border-color py-2 px-3 white-color rounded font-size-750' type="button">
+                {!!icon && <Image className='me-3' width={iconSize || 13} src={icon} />}
+                {text}
+            </button>
+        </div>
     )
 }
