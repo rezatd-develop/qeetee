@@ -1,0 +1,13 @@
+import React from 'react';
+
+import CountdownBanner from '@/app/components/banner/CountdownBanner';
+
+export default function HomePageCountDownBanner() {
+    return (
+        <div className='row d-flex justify-content-center white-background mx-0'>
+            <div className='col-8'>
+                <CountdownBanner title='Hurry! Limited Time Offer' details='Sale Ends in' remainingMinutes={0} />
+            </div>
+        </div>
+    )
+}

@@ -5,12 +5,14 @@ import styles from "./page.module.css";
 
 import Header from "./view/header/Header";
 import HomePageHeroBanner from "./view/Home/HomePageHeroBanner";
+import HomePageCountDownBanner from "./view/Home/HomePageCountDownBanner";
 
 export default function Home() {
   return (
     <div className="dark-gray-background">
       <Header />
       <HomePageHeroBanner />
+      <HomePageCountDownBanner />
     </div>
   );
 }
