@@ -1,0 +1,55 @@
+//colors
+$dark-gray-color: #303030;
+$text-color: #FAEFF2;
+
+//font-sizes
+$font-size-750: 0.750rem;
+$font-size-825: 0.875rem;
+$font-size-1000: 1rem;
+$font-size-1125: 1.125rem;
+$font-size-1500: 1.5rem;
+$font-size-1750: 1750rem;
+
+.text-color {
+    color: $text-color;
+}
+
+.dark-gray-background {
+    background-color: $dark-gray-color;
+}
+
+.transparent-background {
+    background-color: transparent;
+}
+
+.text-color-border {
+    border-color: $text-color;
+}
+
+.transparent-border-color {
+    border-color: transparent;
+}
+
+.font-size-750 {
+    font-size: $font-size-750;
+}
+
+.font-size-825 {
+    font-size: $font-size-825;
+}
+
+.font-size-1000 {
+    font-size: $font-size-1000;
+}
+
+.font-size-1125 {
+    font-size: $font-size-1125;
+}
+
+.font-size-1500 {
+    font-size: $font-size-1500;
+}
+
+.font-size-1750 {
+    font-size: $font-size-1750;
+}
