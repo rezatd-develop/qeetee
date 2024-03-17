@@ -1,5 +1,6 @@
 //colors
 $dark-gray-color: #303030;
+$light-gray-color: #F5F5F5;
 $text-color: #FAEFF2;
 $info-color: #636363;
 $white-color: #ffffff;
@@ -33,6 +34,10 @@ $font-size-3000: 3rem;
     color: $pink-color;
 }
 
+.dark-gray-color {
+    color: $dark-gray-color
+}
+
 .white-background {
     background-color: $white-color;
 }
@@ -51,6 +56,10 @@ $font-size-3000: 3rem;
 
 .light-pink-background {
     background-color: $light-pink-color;
+}
+
+.light-gray-background {
+    background-color: $light-gray-color;
 }
 
 .text-color-border {

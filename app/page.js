@@ -9,10 +9,11 @@ import HomePageCommercialVideo from "./view/Home/HomePageCommercialVideo";
 import HomePageOfferProducts from "./view/Home/HomePageOfferProducts";
 import HomePageBlogs from "./view/Home/HomePageBlogs";
 import HomePageFaq from "./view/Home/HomePageFaq";
+import Footer from './components/footer/Footer';
 
 export default function Home() {
   return (
-    <div className="dark-gray-background">
+    <div className="white-background">
       <Header />
       <HomePageHeroBanner />
       <HomePageCountDownBanner />
@@ -21,6 +22,7 @@ export default function Home() {
       <HomePageOfferProducts />
       <HomePageBlogs />
       <HomePageFaq />
+      <Footer />
     </div>
   );
 }
