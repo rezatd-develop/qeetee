@@ -7,6 +7,9 @@ import Header from "./view/header/Header";
 import HomePageHeroBanner from "./view/Home/HomePageHeroBanner";
 import HomePageCountDownBanner from "./view/Home/HomePageCountDownBanner";
 import HomePageProducts from "./view/header/HomePageProducts";
+import HomePageCommercialVideo from "./view/Home/HomePageCommercialVideo";
+import HomePageOfferProducts from "./view/Home/HomePageOfferProducts";
+import HomePageBlogs from "./view/Home/HomePageBlogs";
 
 export default function Home() {
   return (
@@ -15,6 +18,9 @@ export default function Home() {
       <HomePageHeroBanner />
       <HomePageCountDownBanner />
       <HomePageProducts />
+      <HomePageCommercialVideo />
+      <HomePageOfferProducts />
+      <HomePageBlogs />
     </div>
   );
 }

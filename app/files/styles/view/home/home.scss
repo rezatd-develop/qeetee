@@ -40,7 +40,7 @@
 
 @media (min-width: 801px) and (max-width: 1000px) {
     .home-countdown-banner {
-        bottom: 35%;
+        bottom: 20%;
     }
 }
 
@@ -48,4 +48,9 @@
     .home-countdown-banner {
         bottom: 50%;
     }
+}
+
+.blog-card-category-label {
+    position: relative;
+    bottom: 1.3rem;
 }
