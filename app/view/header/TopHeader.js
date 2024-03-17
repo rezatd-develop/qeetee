@@ -11,8 +11,8 @@ import divider from '../../files/images/elements/divider_line.png'
 
 export default function TopHeader() {
     return (
-        <div className='d-flex justify-content-center py-3 align-items-center font-size-750 dark-gray-background'>
-            <div className='d-flex justify-content-between w-75'>
+        <div className='d-flex justify-content-center py-3 align-items-center font-size-750 dark-gray-background row mx-0'>
+            <div className='d-flex justify-content-between col-12 col-lg-9 col-md-9 col-sm-12'>
                 <div className='d-none d-lg-flex d-md-flex d-sm-none align-items-center '>
                     <div className='d-flex align-items-center mx-3'>
                         <SocialIcons />

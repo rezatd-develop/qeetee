@@ -9,8 +9,8 @@ import userIcon from '../../files/images/icons/user_icon.png';
 
 export default function MiddleHeader() {
     return (
-        <div className='bg-light d-flex justify-content-center'>
-            <nav className="navbar navbar-expand-lg navbar-light py-3 w-75">
+        <div className='bg-light d-flex justify-content-center row mx-0'>
+            <nav className="navbar navbar-expand-lg navbar-light py-3 col-12 col-lg-9 col-md-9 col-sm-12">
                 <div className="container-fluid">
                     <Image className='mx-2' width={110} src={logo} />
                     <button className="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
