@@ -15,7 +15,7 @@ export default function HomePageOfferProducts() {
                             <p className='mb-0 font-size-750 fw-bold pink-color'>02 : 23 : 54</p>
                         </div>
                     </div>
-                    <div className='pink-color font-size-875 text-nowrap'>View All</div>
+                    <div className='pink-color font-size-1000 text-nowrap'>View All</div>
                 </div>
                 <div className='d-flex justify-content-center flex-wrap row mx-0'>
                     <ProductCard cardClassName={'col-12 col-lg-3 col-md-4 col-sm-12'}

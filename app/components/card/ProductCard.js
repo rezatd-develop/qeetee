@@ -13,7 +13,7 @@ export default function ProductCard({ cardClassName, img, slogan, title, price }
             <p className='mb-0 mt-2 font-size-750 info-color'>{slogan}</p>
             <p className='fw-bold d-flex justify-content-center'>{title}</p>
             <img className='w-50 mb-2' src={ratingElement.src} />
-            <p className='font-size-875 fw-bold'>{price}</p>
+            <p className='font-size-1000 fw-bold'>{price}</p>
             <SecondaryPinkButton icon={bagWhiteIcon} text='ADD TO BAG' />
         </div>
     )

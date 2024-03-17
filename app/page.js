@@ -1,7 +1,5 @@
-import Image from "next/image";
 import 'bootstrap/dist/css/bootstrap.css';
 import './files/styles/common.scss';
-import styles from "./page.module.css";
 
 import Header from "./view/header/Header";
 import HomePageHeroBanner from "./view/Home/HomePageHeroBanner";
@@ -10,6 +8,7 @@ import HomePageProducts from "./view/header/HomePageProducts";
 import HomePageCommercialVideo from "./view/Home/HomePageCommercialVideo";
 import HomePageOfferProducts from "./view/Home/HomePageOfferProducts";
 import HomePageBlogs from "./view/Home/HomePageBlogs";
+import HomePageFaq from "./view/Home/HomePageFaq";
 
 export default function Home() {
   return (
@@ -21,6 +20,7 @@ export default function Home() {
       <HomePageCommercialVideo />
       <HomePageOfferProducts />
       <HomePageBlogs />
+      <HomePageFaq />
     </div>
   );
 }
