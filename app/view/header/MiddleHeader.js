@@ -20,8 +20,8 @@ export default function MiddleHeader() {
                     <div class="collapse navbar-collapse justify-content-end" id="navbarNavAltMarkup">
                         <div class="navbar-nav">
                             <PrimarySearch placeHolder='Search For Products And Brands' />
-                            <PrimaryButton icon={userIcon} text='Log in / Sign Up' />
-                            <PrimaryButton icon={userIcon} text='My bag' />
+                            <PrimaryButton icon={userIcon} textClassName='font-size-750' text='Log in / Sign Up' />
+                            <PrimaryButton icon={userIcon} textClassName='font-size-750' text='My bag' />
                         </div>
                     </div>
                 </div>

@@ -1,11 +1,12 @@
+import clsx from 'clsx';
 import Image from 'next/image';
 import React from 'react';
 
-export default function PrimaryButton({ icon, iconSize, text }) {
+export default function PrimaryButton({ icon, iconSize, text, buttonClassName, textClassName }) {
     return (
-        <button type="button" className='transparent-border-color transparent-background text-nowrap'>
+        <button type="button" className={clsx('transparent-border-color transparent-background text-nowrap', buttonClassName)}>
             {!!icon && <Image className='mx-2' width={iconSize || 18} src={icon} />}
-            <span className='font-size-750'>{text}</span>
+            <span className={textClassName}>{text}</span>
         </button>
     )
 }
