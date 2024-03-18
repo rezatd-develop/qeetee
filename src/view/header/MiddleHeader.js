@@ -1,8 +1,8 @@
 import React from 'react';
 import Image from 'next/image';
 
-import PrimaryButton from '@/app/components/button/PrimaryButton';
-import PrimarySearch from '@/app/components/search/PrimarySearch';
+import PrimaryButton from '@/src/components/button/PrimaryButton';
+import PrimarySearch from '@/src/components/search/PrimarySearch';
 
 import logo from '../../files/images/company/logo_sm.png';
 import userIcon from '../../files/images/icons/user_icon.png';

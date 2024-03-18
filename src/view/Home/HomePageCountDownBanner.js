@@ -1,6 +1,7 @@
 import React from 'react';
 
-import CountdownBanner from '@/app/components/banner/CountdownBanner';
+import CountdownBanner from '@/src/components/banner/CountdownBanner';
+
 
 export default function HomePageCountDownBanner() {
     return (

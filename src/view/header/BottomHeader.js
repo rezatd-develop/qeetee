@@ -1,4 +1,4 @@
-import PrimaryButton from '@/app/components/button/PrimaryButton'
+import PrimaryButton from '@/src/components/button/PrimaryButton'
 import React from 'react'
 
 export default function BottomHeader() {

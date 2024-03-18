@@ -3,10 +3,10 @@
 import Image from 'next/image';
 import React from 'react';
 
-import PrimarySelect from '@/app/components/select/PrimarySelect';
-import SocialIcons from '@/app/components/social/SocialIcons';
-import location from '../../files/images/icons/location_icon.png';
+import PrimarySelect from '@/src/components/select/PrimarySelect';
+import SocialIcons from '@/src/components/social/SocialIcons';
 import divider from '../../files/images/elements/divider_line.png'
+import location from '../../files/images/icons/location_icon.png';
 
 
 export default function TopHeader() {

@@ -5,7 +5,6 @@ import clsx from 'clsx';
 
 import '../../files/styles/view/home/home.scss'
 import SecondaryPinkButton from '../button/SecondaryPinkButton';
-import { isMobileDevice } from '@/app/helper/CommonHelper';
 
 export default function PrimaryHero({ bannerImage, title, detail, buttonText }) {
 

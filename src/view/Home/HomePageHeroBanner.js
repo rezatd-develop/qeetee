@@ -1,6 +1,6 @@
 import React from 'react';
 
-import PrimaryHero from '@/app/components/Hero/PrimaryHero';
+import PrimaryHero from '@/src/components/Hero/PrimaryHero';
 import bannerImage from '../../files/images/banners/main-page-shopping-benner.png';
 
 export default function HomePageHeroBanner() {

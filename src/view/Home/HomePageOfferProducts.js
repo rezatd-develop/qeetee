@@ -1,6 +1,6 @@
 import React from 'react';
 
-import ProductCard from '@/app/components/card/ProductCard';
+import ProductCard from '@/src/components/card/ProductCard';
 import redHoodie from '../../files/images/products/red_hoodie.png';
 
 export default function HomePageOfferProducts() {

@@ -1,7 +1,7 @@
 import React from 'react';
 
-import BlogCard from '@/app/components/card/BlogCard';
 import blogImg from '../../files/images/blogs/blog_image.png'
+import BlogCard from '@/src/components/card/BlogCard';
 
 export default function HomePageBlogs() {
     return (

@@ -1,6 +1,7 @@
 import React from 'react';
 
-import Faq from '@/app/components/faq/Faq';
+import Faq from '@/src/components/faq/Faq';
+
 
 export default function HomePageFaq() {
     return (
