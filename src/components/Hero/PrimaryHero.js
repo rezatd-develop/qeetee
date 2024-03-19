@@ -20,7 +20,7 @@ export default function PrimaryHero({ bannerImage, title, detail, buttonText }) 
                 <div className='ms-3 ms-lg-5 ms-md-5 ms-sm-3'>
                     <p className={clsx('font-size-3000 lh-sm', 'white-color fw-bold home-hero-slider-title')}>{title}</p>
                     <p className='text-color my-4 font-size-875 prompt-font'>{detail}</p>
-                    {!!buttonText && <SecondaryPinkButton text={buttonText} />}
+                    {!!buttonText && <SecondaryPinkButton buttonClassName='rounded' text={buttonText} />}
                 </div>
             </div>
         </div>

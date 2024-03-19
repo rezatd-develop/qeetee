@@ -16,3 +16,12 @@
     background-color: black;
     color: white;
 }
+
+.file-uploader {
+    border: rgb(186, 186, 186) 1px dotted;
+}
+
+.purchase-message::placeholder {
+    color: rgb(181, 181, 181);
+    font-size: 0.75rem;
+}

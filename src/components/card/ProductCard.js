@@ -14,7 +14,7 @@ export default function ProductCard({ cardClassName, img, slogan, title, price }
             <p className='fw-bold d-flex justify-content-center'>{title}</p>
             <img className='w-50 mb-2' src={ratingElement.src} />
             <p className='font-size-1000 fw-bold'>{price}</p>
-            <SecondaryPinkButton icon={bagWhiteIcon} text='ADD TO BAG' />
+            <SecondaryPinkButton buttonClassName='rounded' icon={bagWhiteIcon} text='ADD TO BAG' />
         </div>
     )
 }
