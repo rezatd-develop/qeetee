@@ -6,10 +6,12 @@ $info-color: #636363;
 $white-color: #ffffff;
 $pink-color: #E61F7F;
 $light-pink-color: #FAEFF2;
+$dark-blue: #000040;
+$deActive-color: #DCDCDC;
 
 //font-sizes
 $font-size-750: 0.750rem;
-$font-size-1000: 0.875rem;
+$font-size-875: 0.875rem;
 $font-size-1000: 1rem;
 $font-size-1125: 1.125rem;
 $font-size-1500: 1.5rem;
@@ -86,6 +88,14 @@ $font-size-3000: 3rem;
     color: $dark-gray-color
 }
 
+.dark-blue-color {
+    color: $dark-blue;
+}
+
+.deactive-color {
+    color: $deActive-color;
+}
+
 .white-background {
     background-color: $white-color;
 }
@@ -110,6 +120,15 @@ $font-size-3000: 3rem;
     background-color: $light-gray-color;
 }
 
+.dark-blue-background {
+    background-color: $dark-blue;
+    ;
+}
+
+.deactive-background {
+    background-color: $deActive-color;;
+}
+
 .text-color-border {
     border-color: $text-color;
 }
@@ -118,12 +137,17 @@ $font-size-3000: 3rem;
     border-color: transparent;
 }
 
+.pink-border {
+    border-color: $pink-color;
+    border-bottom-width: 4px;
+}
+
 .font-size-750 {
     font-size: $font-size-750;
 }
 
-.font-size-1000 {
-    font-size: $font-size-1000;
+.font-size-875 {
+    font-size: $font-size-875;
 }
 
 .font-size-1000 {

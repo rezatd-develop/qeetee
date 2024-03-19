@@ -29,7 +29,7 @@ export default function TopHeader() {
                     </div>
                     <Image className='mx-1' src={divider} />
                     <div>
-                        <PrimarySelect options={['English', 'Persian']} />
+                        <PrimarySelect options={['English', 'France']} />
                     </div>
                 </div>
             </div>

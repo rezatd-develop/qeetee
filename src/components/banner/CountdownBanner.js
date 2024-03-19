@@ -1,6 +1,3 @@
-import Image from 'next/image';
-import React from 'react';
-
 import bannerImage from '../../files/images/banners/model-man.png';
 import Countdown from '../countdown/Countdown';
 
