@@ -5,7 +5,6 @@ import Image from 'next/image';
 import SecondarySelect from '@/src/components/select/SeconarySelect';
 import ProductSizes from './ProductSizes';
 
-import '../../files/styles/view/productDetail/productDetail.scss';
 import ratingElement from '../../files/images/elements/rating.png';
 import divider from '../../files/images/elements/divider_line.png';
 import questionIcon from '../../files/images/elements/question.png';
