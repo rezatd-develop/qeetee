@@ -21,6 +21,10 @@
     border: rgb(186, 186, 186) 1px dotted;
 }
 
+.purchase-message {
+    border: rgb(185, 185, 185) 1px solid;
+}
+
 .purchase-message::placeholder {
     color: rgb(181, 181, 181);
     font-size: 0.75rem;
@@ -32,4 +36,8 @@
 
 .review-load-more {
     border-top: gray 2px solid;
+}
+
+.review-detail {
+    height: 60px;
 }

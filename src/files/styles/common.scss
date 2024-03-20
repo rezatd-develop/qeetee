@@ -2,6 +2,7 @@
 $dark-gray-color: #303030;
 $light-gray-color: #F5F5F5;
 $text-color: #FAEFF2;
+$light-text-color: #9A9797;
 $info-color: #636363;
 $white-color: #ffffff;
 $pink-color: #E61F7F;
@@ -99,6 +100,10 @@ $font-size-3000: 3rem;
 
 .deactive-color {
     color: $deActive-color;
+}
+
+.light-text-color {
+    color: $light-text-color;
 }
 
 .white-background {

@@ -7,6 +7,7 @@ import ProductTabs from "./ProductTabs";
 import PlainTab from "@/src/components/tab/PlainTab";
 import Reviews from "./Reviews";
 import '../../files/styles/view/productDetail/productDetail.scss';
+import LeaveProductReview from "./LeaveProductReview";
 
 export default function ProductDetailPage() {
     const [selectedTab, setSelectedTab] = useState(1);
@@ -23,10 +24,13 @@ export default function ProductDetailPage() {
                     <ProductConfiguration />
                 </div>
             </div>
-            <div className="row mx-0 col-12 col-lg-8 col-md-11 col-sm-12 my-4">
-                <div className="col-12 col-lg-6 col-md-7 col-sm-10 ms-0 ms-lg-0 ms-md-2 ms-sm-0">
+            <div className="row mx-0 col-12 col-lg-9 col-md-12 col-sm-12 my-4 f-flex justify-content-between">
+                <div className="col-12 col-lg-6 col-md-6 col-sm-10 ms-0 ms-lg-0 ms-md-2 ms-sm-0 mb-4">
                     <ProductTabs activeTab={selectedTab} tabChanged={tabChanged} />
                     {selectedTab === 1 || selectedTab === 2 ? <PlainTab /> : <Reviews />}
+                </div>
+                <div className="col-12 col-lg-6 col-md-6 col-sm-10 ms-lg-0 ms-md-2 ms-sm-0 light-gray-background px-4 py-3">
+                    <LeaveProductReview />
                 </div>
             </div>
             <div>
