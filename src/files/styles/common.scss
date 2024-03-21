@@ -156,9 +156,14 @@ $font-size-3000: 3rem;
     border-color: transparent;
 }
 
-.pink-border {
+.pink-border-bottom {
     border-color: $pink-color;
     border-bottom-width: 4px;
+}
+
+.pink-border {
+    border-color: $pink-color;
+    border-width: 1px;
 }
 
 .font-size-750 {
@@ -195,4 +200,17 @@ $font-size-3000: 3rem;
 
 .font-size-3000 {
     font-size: $font-size-3000;
+}
+
+.purchase-message {
+    border: rgb(206, 205, 205) 1px solid;
+}
+
+.purchase-message::placeholder {
+    color: rgb(220, 220, 220);
+    font-size: 0.75rem;
+}
+
+.long-input {
+    height: 80px;
 }
