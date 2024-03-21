@@ -9,6 +9,7 @@ $pink-color: #E61F7F;
 $light-pink-color: #FAEFF2;
 $dark-blue: #000040;
 $deActive-color: #DCDCDC;
+$light-gold-color: #F9F5F2;
 
 //font-sizes
 $font-size-750: 0.750rem;
@@ -106,6 +107,10 @@ $font-size-3000: 3rem;
     color: $light-text-color;
 }
 
+.light-gray-color {
+    color: $light-gray-color;
+}
+
 .white-background {
     background-color: $white-color;
 }
@@ -132,11 +137,15 @@ $font-size-3000: 3rem;
 
 .dark-blue-background {
     background-color: $dark-blue;
-    ;
+}
+
+.light-gold-background {
+    background-color: $light-gold-color;
 }
 
 .deactive-background {
-    background-color: $deActive-color;;
+    background-color: $deActive-color;
+    ;
 }
 
 .text-color-border {
