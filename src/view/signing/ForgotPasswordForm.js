@@ -1,8 +1,8 @@
 'use client'
 
-import InputWithIcon from "@/src/components/inputs/inputWithIcon";
 import mailIcon from '../../files/images/icons/mail-01.png';
 import SecondaryPinkButton from "@/src/components/button/SecondaryPinkButton";
+import InputWithIcon from '@/src/components/inputs/InputWithIcon';
 import { useState } from "react";
 
 

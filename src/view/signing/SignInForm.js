@@ -1,8 +1,7 @@
 import SecondaryPinkButton from "@/src/components/button/SecondaryPinkButton";
-import InputWithIcon from "@/src/components/inputs/inputWithIcon";
-
 import lockIcon from '../../files/images/icons/lock-02-icon.png';
 import profileIcon from '../../files/images/icons/profile-ICON.png';
+import InputWithIcon from "@/src/components/inputs/InputWithIcon";
 
 
 export default function SignInForm() {

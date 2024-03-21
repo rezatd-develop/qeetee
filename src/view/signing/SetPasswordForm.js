@@ -1,6 +1,6 @@
 import SecondaryPinkButton from "@/src/components/button/SecondaryPinkButton";
-import InputWithIcon from "@/src/components/inputs/inputWithIcon";
 import profileIcon from '../../files/images/icons/profile-ICON.png';
+import InputWithIcon from "@/src/components/inputs/InputWithIcon";
 
 
 export default function SetPasswordForm() {
