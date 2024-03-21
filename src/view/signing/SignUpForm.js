@@ -1,8 +1,8 @@
 import Image from "next/image";
 import mailIcon from '../../files/images/icons/mail-01.png';
 import lockIcon from '../../files/images/icons/lock-02.png';
-import InputWithIcon from "@/src/components/inputs/inputWithIcon";
 import SecondaryPinkButton from "@/src/components/button/SecondaryPinkButton";
+import InputWithIcon from "@/src/components/inputs/InputWithIcon";
 
 export default function SignUpForm() {
     return (
