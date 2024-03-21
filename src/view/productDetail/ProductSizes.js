@@ -10,7 +10,7 @@ export default function ProductSizes() {
     }
     return (
         <div className="d-flex ">
-            {testSizes.map(item => <ProductSizeItem itemClassName={styles.notSelected} size={item} />)}
+            {testSizes.map((item, index) => <ProductSizeItem key={index} itemClassName={styles.notSelected} size={item} />)}
         </div>
     )
 }

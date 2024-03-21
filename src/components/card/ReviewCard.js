@@ -3,9 +3,9 @@ import React from 'react';
 import ratingImg from '../../files/images/elements/rating.png';
 
 
-export default function ReviewCard({ title, comment, author, images, publishDate, button }) {
+export default function ReviewCard({ key, title, comment, author, images, publishDate, button }) {
     return (
-        <div className='light-gray-background p-3 px-4 my-3'>
+        <div key={key} className='light-gray-background p-3 px-4 my-3'>
             <Image width={90} src={ratingImg} />
             <p className='font-size-875 mt-2 fw-bold mb-2'>{title}</p>
             <p className='font-size-875'>{comment}</p>

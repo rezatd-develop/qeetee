@@ -34,7 +34,8 @@ export default function Reviews() {
         <div className="mt-3">
             <ReviewsSummary />
             {testData.map(item =>
-                <ReviewCard title={item.title}
+                <ReviewCard key={item.id}
+                    title={item.title}
                     comment={item.comment}
                     images={item.images}
                     author={item.author}
