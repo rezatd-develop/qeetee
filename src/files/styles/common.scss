@@ -6,6 +6,7 @@ $light-text-color: #9A9797;
 $info-color: #636363;
 $white-color: #ffffff;
 $pink-color: #E61F7F;
+$lighter-pink-color: #FF89C2;
 $light-pink-color: #FAEFF2;
 $dark-blue: #000040;
 $deActive-color: #DCDCDC;
@@ -89,6 +90,10 @@ $font-size-3000: 3rem;
 
 .pink-color {
     color: $pink-color;
+}
+
+.lighter-pink-color {
+    color: $lighter-pink-color;
 }
 
 .dark-gray-color {
