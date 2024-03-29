@@ -1,5 +1,5 @@
 import Script from "next/script";
-import { Providers } from "./GlobalRedux/provider";
+import { Providers } from "./GlobalRedux/Provider";
 
 export const metadata = {
   title: 'Next.js',
