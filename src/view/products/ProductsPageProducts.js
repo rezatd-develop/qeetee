@@ -1,4 +1,4 @@
-import React from 'react';
+
 
 import redHoodie from '../../files/images/products/red_hoodie.png';
 import ProductCard from '@/src/components/card/ProductCard';

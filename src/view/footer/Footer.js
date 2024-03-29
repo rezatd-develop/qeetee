@@ -1,4 +1,4 @@
-import React from 'react';
+
 
 import TopFooter from './TopFooter';
 import MiddleFooter from './MiddleFooter';

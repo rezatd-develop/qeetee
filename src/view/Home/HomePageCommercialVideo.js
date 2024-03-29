@@ -1,4 +1,4 @@
-import React from 'react';
+
 
 import commercialImg from '../../files/images/company/commercial_video.png';
 

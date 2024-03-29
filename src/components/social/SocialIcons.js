@@ -1,4 +1,4 @@
-import React from 'react';
+
 import Image from 'next/image';
 
 import facebook from '../../files/images/icons/facebook_icon.png';

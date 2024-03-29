@@ -6,7 +6,7 @@ import clsx from 'clsx';
 import '../../files/styles/view/home/home.scss'
 import SecondaryPinkButton from '../button/SecondaryPinkButton';
 
-export default function PrimaryHero({ bannerImage, title, detail, buttonText }) {
+export default function PrimaryHero({ onClick, bannerImage, title, detail, buttonText }) {
 
     // useEffect(() => {
     //     setFontSize()
@@ -20,7 +20,7 @@ export default function PrimaryHero({ bannerImage, title, detail, buttonText }) 
                 <div className='ms-3 ms-lg-5 ms-md-5 ms-sm-3'>
                     <p className={clsx('font-size-3000 lh-sm', 'white-color fw-bold home-hero-slider-title')}>{title}</p>
                     <p className='text-color my-4 font-size-875 prompt-font'>{detail}</p>
-                    {!!buttonText && <SecondaryPinkButton buttonClassName='rounded' text={buttonText} />}
+                    {!!buttonText && <SecondaryPinkButton onClick={onClick} buttonClassName='rounded' text={buttonText} />}
                 </div>
             </div>
         </div>

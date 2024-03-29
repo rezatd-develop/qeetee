@@ -1,5 +1,5 @@
 import Image from 'next/image'
-import React from 'react';
+
 import ratingImg from '../../files/images/elements/rating.png';
 
 

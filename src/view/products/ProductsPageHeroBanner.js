@@ -1,4 +1,4 @@
-import React from 'react';
+
 
 import PrimaryHero from '@/src/components/Hero/PrimaryHero';
 import bannerImg from '../../files/images/banners/product-banner.png'

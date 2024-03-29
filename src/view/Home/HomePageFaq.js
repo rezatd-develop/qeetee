@@ -1,4 +1,4 @@
-import React from 'react';
+
 
 import Faq from '@/src/components/faq/Faq';
 

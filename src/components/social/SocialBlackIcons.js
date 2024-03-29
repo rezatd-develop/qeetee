@@ -1,5 +1,5 @@
 import clsx from 'clsx';
-import React from 'react';
+
 import Image from 'next/image';
 
 import twitterBlack from '../../files/images/icons/twitter-black.png';

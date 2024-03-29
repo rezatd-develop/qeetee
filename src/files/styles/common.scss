@@ -161,6 +161,11 @@ $font-size-3000: 3rem;
     border-color: transparent;
 }
 
+.pink-border-only-bottom {
+    border-color: transparent;
+    border-bottom: $pink-color solid 2px;
+}
+
 .pink-border-bottom {
     border-color: $pink-color;
     border-bottom-width: 4px;
@@ -224,4 +229,8 @@ $font-size-3000: 3rem;
 .circle-button {
     width: 45px;
     height: 45px;
+}
+
+.main-search::placeholder {
+    font-size: $font-size-750;
 }

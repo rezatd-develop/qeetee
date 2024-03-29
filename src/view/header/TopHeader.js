@@ -1,7 +1,7 @@
 "use client"
 
 import Image from 'next/image';
-import React from 'react';
+
 
 import PrimarySelect from '@/src/components/select/PrimarySelect';
 import SocialIcons from '@/src/components/social/SocialIcons';
